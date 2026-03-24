@@ -16,11 +16,10 @@ Version 1 completed and hosted
 Version 2 Progress: 50%
 
 
-## Landing Page
-![health fitness](https://github.com/rohansah29/polite-sheep-7319/assets/119648587/548ca961-afd8-44c4-910a-5d0c73896b1b)
+
 
 ## Track your fitness page
-![TrackDataPage](https://raw.githubusercontent.com/rohansah29/polite-sheep-7319/main/src/assets/img/TrackDataPage.png)
+https://github.com/saikrishnamunaga/Health-Fitness-React-App-Modern-Fitness-Tracking-Web-Application.git
 
 This is a health & fitness website which specialize in tracking your fitness activities. The website provides fitness programs,fitness tracking dashboard and fitness related memberships .
 
@@ -45,13 +44,10 @@ Follow the following steps to get development environment running.
 * Clone repository from GitHub
 
   ```bash
-  git clone https://github.com/rohansah29/polite-sheep-7319.git
+  git clone https://github.com/saikrishnamunaga/Health-Fitness-React-App-Modern-Fitness-Tracking-Web-Application.git
   ```
 
-   _OR USING SSH_
-
-  ```bash
-  git clone git@github.com:rohansah29/polite-sheep-7319.git
+  
   ```
 
 * Install node modules
